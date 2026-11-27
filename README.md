@@ -13,6 +13,7 @@ A minimal, responsive academic homepage for GitHub Pages. No build step or exter
 - `assets/hongyi-wang-600.jpg`: progressive JPEG fallback (41 KB).
 - `assets/hongyi-wang.jpg`: retained original source; not requested by the page.
 - `assets/slides/`: the three original talk PDFs, renamed in English and linked from Talks.
+- `assets/papers/public-announcement-logic-with-kvp-operators.pdf`: the ICLA 2027 author accepted manuscript, with the publisher-required version notice and terms-of-use link. Copyright remains with the author; the PDF is not offered under a Creative Commons or other open-access licence. Add the Version of Record DOI to the notice and publication links when available.
 
 Run locally with `python3 -m http.server 8767`, then open `http://127.0.0.1:8767`.
 
